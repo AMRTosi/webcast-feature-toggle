@@ -19,6 +19,9 @@ html {
 
 body {
   margin-bottom: 60px;
+  background-color: #0057b8;
+  background-image: linear-gradient(135deg, #0057b8 0%, #1b6ec2 45%, #6ec1ff 100%);
+  background-attachment: fixed;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
